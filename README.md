@@ -1,11 +1,5 @@
 # `danbugs.github.io`
 
-This repo contains my blog!
+**Archived.** My site now lives at [danbugs.dev](https://danbugs.dev) ([source](https://github.com/danbugs/danbugs.dev)).
 
-I decided to use `mdbook` to structure my blog - a bit unconventional, but I think it can look cool :)
-
-## How to build?
-
-```bash
-mdbook build
-```
+This repository only keeps a page that forwards https://danbugs.github.io/ there.
